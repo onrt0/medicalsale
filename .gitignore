@@ -1,0 +1,13 @@
+# Visual Studio аый╠нд╪Ч
+.vs/
+bin/
+obj/
+*.exe
+*.dll
+*.pdb
+*.log
+*.bak
+*.suo
+*.user
+*.cache
+packages/
